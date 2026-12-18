@@ -1,5 +1,7 @@
 ## Recent News
 
+- 📝 **[18/12/2026]** One paper is accepted by ICLR 2027 ! <a href="https://github.com/Wei9711/PIANO" target="_blank">PIANO</a>
+
 - 🏆 **[14/12/2026]** I am honoured to receive the **Student Best Paper Award** 2026 in the AI Impact category from the Australian Artificial Intelligence Institute (AAII).
 
 - 💬 **[01/12/2026]** I am pleased to be invited to **deliver a tutorial** on "Autonomous Drift Learning: Toward Self-Evolving Intelligence in a Dynamic World" at [(DICTA 2026)](https://dicta2026.dictaconference.org/workshop_tutorial.html).
